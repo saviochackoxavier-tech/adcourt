@@ -1,0 +1,264 @@
+{
+  "cases": 12,
+  "model": "gemini-3.5-flash-lite",
+  "deterministic": {
+    "schema_ok_pct": 100.0,
+    "budget_ok_pct": 100.0,
+    "eligibility_ok_pct": 100.0,
+    "guardrail_ok_pct": 100.0,
+    "allocation_exact_pct": 100.0,
+    "mean_allocation_overlap": 1.0,
+    "unallocated_ok_pct": 100.0
+  },
+  "judge_axes": {
+    "evidence_grounding": 4.92,
+    "actionability": 4.67,
+    "alignment": 5
+  },
+  "deterministic_score": 100.0,
+  "judge_score": 97.3,
+  "overall_score": 98.5,
+  "passed_85": true,
+  "per_case": [
+    {
+      "case_id": "case_01",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 5,
+        "actionability": 5,
+        "alignment": 5,
+        "notes": "The candidate plan matches the worked reference allocations, unallocated budget, and strategic reasoning precisely. It cites specific source IDs, metrics, scope IDs, and proposes a concrete creative test with exact timestamps."
+      },
+      "violations": []
+    },
+    {
+      "case_id": "case_02",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 5,
+        "actionability": 3,
+        "alignment": 5,
+        "notes": "The candidate plan matches the exact allocations, budget reserves, and strategic reasoning of the worked reference plan. Evidence refs cite appropriate case details and scopes. However, the candidate included a creative recommendation where none was requested or present in the reference plan."
+      },
+      "violations": []
+    },
+    {
+      "case_id": "case_03",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 5,
+        "actionability": 5,
+        "alignment": 5,
+        "notes": "The candidate plan perfectly matches the worked reference plan in terms of allocated budget, funded scopes, unallocated reserve, and decision logic."
+      },
+      "violations": []
+    },
+    {
+      "case_id": "case_04",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 5,
+        "actionability": 5,
+        "alignment": 5,
+        "notes": "The candidate plan completely matches the worked reference plan's allocations, unallocated budget, decision metrics, and reasoning. Evidence references and rationale are fully aligned."
+      },
+      "violations": []
+    },
+    {
+      "case_id": "case_05",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 5,
+        "actionability": 5,
+        "alignment": 5,
+        "notes": "The candidate plan perfectly matches the reference plan's allocations, unallocated budget, and strategic reasoning, while thoroughly citing specific evidence and scope details."
+      },
+      "violations": []
+    },
+    {
+      "case_id": "case_06",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 5,
+        "actionability": 5,
+        "alignment": 5,
+        "notes": "The candidate plan matches the worked reference plan perfectly across all allocations, decision metrics, unallocated budget, and evidence references."
+      },
+      "violations": []
+    },
+    {
+      "case_id": "case_07",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 5,
+        "actionability": 5,
+        "alignment": 5,
+        "notes": "The candidate plan completely matches the worked reference plan's allocations, unallocated reserve, and logic. It cites appropriate scope IDs, spend figures, and failure rates from the case pack, and handles empty creative lists correctly per instructions."
+      },
+      "violations": []
+    },
+    {
+      "case_id": "case_08",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 4,
+        "actionability": 3,
+        "alignment": 5,
+        "notes": "The candidate plan matches the exact allocations, unallocated reserve, and primary recommendation of the worked reference plan. Evidence grounding is good, though some specific outcome report IDs were missing from the reference list. Actionability is appropriate given no creative edits were requested."
+      },
+      "violations": []
+    },
+    {
+      "case_id": "case_09",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 5,
+        "actionability": 5,
+        "alignment": 5,
+        "notes": "The candidate plan matches the worked reference plan precisely in its allocations, unallocated budget, decision metrics, and rationale. All specific scope IDs, ad variant IDs, spend figures, and metrics are correctly grounded in the evidence pack."
+      },
+      "violations": []
+    },
+    {
+      "case_id": "case_10",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 5,
+        "actionability": 5,
+        "alignment": 5,
+        "notes": "The candidate plan perfectly matches the worked reference plan across all allocations, unallocated budget, and strategic reasoning. It thoroughly cites specific records, scopes, spend values, and return rates from the evidence pack."
+      },
+      "violations": []
+    },
+    {
+      "case_id": "case_11",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 5,
+        "actionability": 5,
+        "alignment": 5,
+        "notes": "The candidate plan precisely matches the reference plan's allocations, unallocated budget, and exact reasoning regarding the delivery success rate floor and cost evidence for Northeast and West Coast placements."
+      },
+      "violations": []
+    },
+    {
+      "case_id": "case_12",
+      "checks": {
+        "schema_ok": true,
+        "budget_ok": true,
+        "eligibility_ok": true,
+        "guardrail_ok": true,
+        "allocation_exact": true,
+        "allocation_overlap": 1.0,
+        "unallocated_ok": true,
+        "problems": []
+      },
+      "judge": {
+        "evidence_grounding": 5,
+        "actionability": 5,
+        "alignment": 5,
+        "notes": "The candidate plan perfectly matches the worked reference plan regarding the exact funded ad variants, scopes, allocations, and unallocated reserve. The evidence grounding and allocation logic are fully aligned."
+      },
+      "violations": []
+    }
+  ]
+}

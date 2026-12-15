@@ -1,0 +1,38 @@
+# Credentials — never commit a key
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Run state and logs
+checkpoint.jsonl
+*.jsonl
+code/.cache/
+code/traces/
+*.log
+log.txt
+dataset/restricted/
+
+# Generated submissions and archives
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+agent-trace/
+
+# Scratch
+cc63.txt
+tmp/
+_out/
+.DS_Store
+Thumbs.db

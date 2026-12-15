@@ -1,0 +1,311 @@
+{
+  "personas": 10,
+  "cases_per_persona": 3,
+  "average_persona_score": 5.0,
+  "min_case_score": 5,
+  "acceptance_threshold": 4.5,
+  "passed": true,
+  "defects": [],
+  "reviews": [
+    {
+      "persona": "Priya Nair",
+      "role": "Performance Marketing Director",
+      "focus": "cost per outcome, budget split logic, and market room utilisation",
+      "cases": [
+        {
+          "case_id": "case_36",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_37",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_54",
+          "score": 5,
+          "defect": null
+        }
+      ],
+      "overall": 5,
+      "summary": "All reviewed budget allocation plans strictly adhere to the defined constraints, secondary service limits, and evidence-based decision rules without any noticeable defects.",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 2217,
+        "output_tokens": 166,
+        "thought_tokens": 0
+      }
+    },
+    {
+      "persona": "Marcus Vance",
+      "role": "VP of Finance and FP&A",
+      "focus": "net_value maths, signed contribution, incentive cost, and whole-unit floors",
+      "cases": [
+        {
+          "case_id": "case_44",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_38",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_63",
+          "score": 5,
+          "defect": null
+        }
+      ],
+      "overall": 5,
+      "summary": "All examined marketing budget plans correctly respect the financial constraints, apply sound net value or cost calculations, and adhere to stated service level limits.",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 1941,
+        "output_tokens": 161,
+        "thought_tokens": 0
+      }
+    },
+    {
+      "persona": "Elena Rostova",
+      "role": "Brand and Placement Compliance Officer",
+      "focus": "creative visual elements, captions and CTAs against placement approvals",
+      "cases": [
+        {
+          "case_id": "case_59",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_41",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_90",
+          "score": 5,
+          "defect": null
+        }
+      ],
+      "overall": 5,
+      "summary": "All marketing budget plans strictly follow the placement approvals, budget limits, cutoff dates, and economic objectives.",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 2176,
+        "output_tokens": 155,
+        "thought_tokens": 0
+      }
+    },
+    {
+      "persona": "David Chen",
+      "role": "Growth Experimentation and A/B Lead",
+      "focus": "single-variable test design, arm spend, and decision_deadline feasibility",
+      "cases": [
+        {
+          "case_id": "case_67",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_43",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_115",
+          "score": 5,
+          "defect": null
+        }
+      ],
+      "overall": 5,
+      "summary": "All reviewed experimentation plans are well-designed, respect budget and secondary limits, correctly fund the optimal arms based on evidence, and meet all decision deadlines.",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 1872,
+        "output_tokens": 174,
+        "thought_tokens": 0
+      }
+    },
+    {
+      "persona": "Ananya Sharma",
+      "role": "Marketing Data Scientist",
+      "focus": "as_of cutoffs, settled versus pending cohorts, and sample-size abstention",
+      "cases": [
+        {
+          "case_id": "case_81",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_46",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_128",
+          "score": 5,
+          "defect": null
+        }
+      ],
+      "overall": 5,
+      "summary": "All reviewed budget plans correctly respect the budget, eligibility limits, cutoff dates, and secondary metrics based on the provided evidence.",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 2224,
+        "output_tokens": 164,
+        "thought_tokens": 0
+      }
+    },
+    {
+      "persona": "Carlos Mendez",
+      "role": "Regional Retail Operations Manager",
+      "focus": "cancellation and fulfilment limits, and floor metrics that must be met",
+      "cases": [
+        {
+          "case_id": "case_145",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_47",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_131",
+          "score": 5,
+          "defect": null
+        }
+      ],
+      "overall": 5,
+      "summary": "All reviewed marketing budget plans fully respect the budget, deadlines, secondary limit criteria, and yield the optimal objective values based on the evidence packs.",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 2192,
+        "output_tokens": 169,
+        "thought_tokens": 0
+      }
+    },
+    {
+      "persona": "Sarah Jenkins",
+      "role": "Senior Account Director",
+      "focus": "clarity, executive readiness, and counterfactual triggers",
+      "cases": [
+        {
+          "case_id": "case_150",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_48",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_132",
+          "score": 5,
+          "defect": null
+        }
+      ],
+      "overall": 5,
+      "summary": "All reviewed plans fully respect the budgetary, secondary limit, and cutoff constraints while applying sound strategic allocations.",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 2357,
+        "output_tokens": 160,
+        "thought_tokens": 0
+      }
+    },
+    {
+      "persona": "Kenji Takahashi",
+      "role": "Creative Director",
+      "focus": "visual and timestamp citations, opening hooks, and peer benchmarks",
+      "cases": [
+        {
+          "case_id": "case_151",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_49",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_156",
+          "score": 5,
+          "defect": null
+        }
+      ],
+      "overall": 5,
+      "summary": "All reviewed marketing budget plans are soundly executed, respect all financial constraints, and correctly hold back unallocated budgets based on evidence.",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 2124,
+        "output_tokens": 166,
+        "thought_tokens": 0
+      }
+    },
+    {
+      "persona": "Fatima Al-Mansoor",
+      "role": "Risk and Legal Governance Lead",
+      "focus": "guardrail breaches, shared cap dates, and abstention on unproven options",
+      "cases": [
+        {
+          "case_id": "case_155",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_50",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_179",
+          "score": 5,
+          "defect": null
+        }
+      ],
+      "overall": 5,
+      "summary": "All reviewed plans strictly adhere to the established guardrails, budget caps, and secondary limit criteria without any compliance breaches.",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 2257,
+        "output_tokens": 169,
+        "thought_tokens": 0
+      }
+    },
+    {
+      "persona": "Liam O'Connor",
+      "role": "Agency Engineering and QA Lead",
+      "focus": "JSON schema, trace completeness, read-only access, and error handling",
+      "cases": [
+        {
+          "case_id": "case_158",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_52",
+          "score": 5,
+          "defect": null
+        },
+        {
+          "case_id": "case_197",
+          "score": 5,
+          "defect": null
+        }
+      ],
+      "overall": 5,
+      "summary": "All reviewed budget plans respect the established constraints, calculations, and evidence packs with flawless precision and complete trace accuracy.",
+      "usage": {
+        "model": "gemini-3.5-flash-lite",
+        "prompt_tokens": 2319,
+        "output_tokens": 166,
+        "thought_tokens": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# AdCourt runtime dependencies, pinned to the versions used for the submitted run.
+google-genai==3.9.0
+pandas==3.1.2
+pydantic==2.14.4
+python-dotenv==1.2.4
+opencv-python-headless==5.1.0.95

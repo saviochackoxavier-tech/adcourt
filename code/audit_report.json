@@ -1,0 +1,4508 @@
+{
+  "cases": 500,
+  "cases_with_issues": 0,
+  "issue_categories": {},
+  "cases_with_warnings": 0,
+  "per_case": [
+    {
+      "case_id": "case_36",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_37",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 100,
+      "unallocated": 30.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_38",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_41",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_43",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_44",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_46",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_47",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_48",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_49",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_50",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 115,
+      "unallocated": 51.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_52",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_54",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 71,
+      "unallocated": 89.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_55",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_57",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_58",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_59",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_60",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_61",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_62",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 62,
+      "unallocated": 63.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_63",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 83,
+      "unallocated": 62.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_64",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_65",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_67",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_68",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_70",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_71",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_72",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_73",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_74",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_75",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_76",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_77",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_78",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_80",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_81",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_82",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_83",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_85",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_86",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_87",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 65,
+      "unallocated": 65.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_88",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 149,
+      "unallocated": 17.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_89",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_90",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_91",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 147,
+      "unallocated": 27.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_93",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_94",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_99",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_100",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_101",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_102",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_103",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_106",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_107",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_109",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_111",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_112",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_113",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 109,
+      "unallocated": 65.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_114",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_115",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_116",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_117",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_118",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 77,
+      "unallocated": 78.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_119",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_121",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 122,
+      "unallocated": 62.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_122",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 139,
+      "unallocated": 37.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_123",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_124",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_126",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_127",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_128",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_129",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 70,
+      "unallocated": 70.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_131",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_132",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_133",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_134",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_135",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_138",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 46.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_139",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 80,
+      "unallocated": 80.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_140",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_141",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_142",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_143",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_145",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_147",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_148",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 60,
+      "unallocated": 60.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_149",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_150",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 97,
+      "unallocated": 28.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_151",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_152",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_153",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 153,
+      "unallocated": 43.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_155",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_156",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 97,
+      "unallocated": 28.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_157",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_158",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_160",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_161",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_162",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_164",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_165",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_166",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_168",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_169",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_170",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_171",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_172",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_173",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_175",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_176",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_177",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_178",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_179",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_180",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_182",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 133,
+      "unallocated": 63.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_183",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_184",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_188",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_189",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_190",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_191",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 75,
+      "unallocated": 75.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_192",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_193",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_195",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 10.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_196",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_197",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 69,
+      "unallocated": 86.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_198",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_199",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_200",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_201",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 115,
+      "unallocated": 45.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_202",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_205",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_207",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_208",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_209",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_210",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_211",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_212",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 112,
+      "unallocated": 43.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_213",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_214",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_215",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_216",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_217",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_218",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_219",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_221",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_222",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_224",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 10.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_225",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 75,
+      "unallocated": 75.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_226",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_227",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 77,
+      "unallocated": 78.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_228",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_229",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_231",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_232",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_233",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 171,
+      "unallocated": 44.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_234",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_235",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_236",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_237",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_238",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_240",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_241",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_242",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_243",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_244",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_245",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_246",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_247",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 53,
+      "unallocated": 67.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_249",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_250",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_251",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_253",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_254",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 80,
+      "unallocated": 80.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_255",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_256",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 95,
+      "unallocated": 25.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_257",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_258",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 105,
+      "unallocated": 35.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_260",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_261",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 95,
+      "unallocated": 25.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_263",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_264",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_265",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 110,
+      "unallocated": 40.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_266",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 100,
+      "unallocated": 30.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_267",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_268",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_270",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_272",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_273",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_274",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_275",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 25.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_276",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_277",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_281",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_282",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_283",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_285",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_287",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_288",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_289",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_290",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 80,
+      "unallocated": 80.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_291",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_293",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_294",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_295",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_296",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_297",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_298",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 75,
+      "unallocated": 75.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_299",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_300",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_302",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_303",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_304",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_305",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_306",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_307",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 75,
+      "unallocated": 85.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_308",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 55,
+      "unallocated": 65.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_309",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_311",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 60,
+      "unallocated": 60.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_312",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_313",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_314",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_315",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_316",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_317",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_318",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_319",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_320",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 10.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_322",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_323",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_325",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_326",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_327",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 60,
+      "unallocated": 60.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_328",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_329",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_330",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 102,
+      "unallocated": 33.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_331",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_332",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_333",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_334",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 102,
+      "unallocated": 33.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_335",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 75,
+      "unallocated": 75.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_336",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_337",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_339",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_340",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_342",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_343",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_346",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_347",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_348",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_349",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_350",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_351",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_352",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 144,
+      "unallocated": 71.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_353",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 105,
+      "unallocated": 35.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_354",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_355",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_358",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_359",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_360",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_361",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_362",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_364",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_365",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_366",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_367",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 65,
+      "unallocated": 65.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_370",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 80,
+      "unallocated": 80.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_371",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_372",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_374",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 170,
+      "unallocated": 37.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_375",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_376",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_377",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_378",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_379",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_380",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_382",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_383",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_384",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_385",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 65,
+      "unallocated": 65.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_386",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_387",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_388",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_389",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_390",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 75,
+      "unallocated": 75.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_391",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_392",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_393",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_394",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_395",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_396",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 95,
+      "unallocated": 25.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_397",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_398",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_399",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_400",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_401",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_402",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 10.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_404",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_406",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_407",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_408",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_409",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_411",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_412",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_413",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_414",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 143,
+      "unallocated": 41.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_415",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_416",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_417",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_418",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_419",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 95,
+      "unallocated": 25.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_421",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_422",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_423",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 70,
+      "unallocated": 70.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_424",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_425",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_426",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 46.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_427",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_429",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 0,
+      "unallocated": 140.0,
+      "allocations": 0
+    },
+    {
+      "case_id": "case_430",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 107,
+      "unallocated": 38.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_431",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_432",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_433",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 110,
+      "unallocated": 30.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_434",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_435",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_436",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 72,
+      "unallocated": 73.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_437",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_438",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_440",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 65,
+      "unallocated": 80.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_441",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 95,
+      "unallocated": 25.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_442",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_443",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_444",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 95,
+      "unallocated": 25.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_446",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 122,
+      "unallocated": 54.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_447",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_448",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_449",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_450",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_451",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_452",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_453",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_454",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_455",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_456",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_457",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_458",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_459",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 110,
+      "unallocated": 30.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_460",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_461",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_462",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 62,
+      "unallocated": 63.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_463",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 97,
+      "unallocated": 28.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_464",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_465",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 10.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_466",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_467",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_468",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_469",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_470",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_471",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_472",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 97,
+      "unallocated": 28.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_473",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 77,
+      "unallocated": 78.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_474",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_477",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 57,
+      "unallocated": 73.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_479",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_480",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_481",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_482",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_483",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_484",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_485",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_486",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_487",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 60,
+      "unallocated": 60.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_488",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_490",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 163,
+      "unallocated": 41.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_491",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_492",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 77,
+      "unallocated": 78.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_494",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_495",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_497",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_498",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 72,
+      "unallocated": 73.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_499",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_500",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_501",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_502",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_503",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_505",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 110,
+      "unallocated": 40.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_507",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_510",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_512",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 97,
+      "unallocated": 28.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_513",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_514",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 62,
+      "unallocated": 63.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_515",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_516",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_517",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_518",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_519",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_520",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 60,
+      "unallocated": 70.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_521",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_522",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 62,
+      "unallocated": 63.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_523",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_525",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_526",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 100,
+      "unallocated": 30.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_528",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_529",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 97,
+      "unallocated": 28.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_531",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_532",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_533",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 10.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_534",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_535",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_536",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_537",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 100,
+      "unallocated": 30.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_538",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_539",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_541",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_542",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_543",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_544",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_545",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 65,
+      "unallocated": 65.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_546",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 107,
+      "unallocated": 38.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_547",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_548",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_550",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_551",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_552",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 105,
+      "unallocated": 35.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_553",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_554",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_555",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 70,
+      "unallocated": 70.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_556",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 107,
+      "unallocated": 38.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_557",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 62,
+      "unallocated": 63.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_559",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 62,
+      "unallocated": 63.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_561",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_562",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_565",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_567",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_568",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_569",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_570",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_571",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_572",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_573",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_574",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_575",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 110,
+      "unallocated": 40.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_576",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 67,
+      "unallocated": 68.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_577",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_578",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_579",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_580",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_581",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_582",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_584",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 115,
+      "unallocated": 45.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_585",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 110,
+      "unallocated": 40.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_586",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 73,
+      "unallocated": 82.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_587",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_588",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_589",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_590",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_591",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 112,
+      "unallocated": 43.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_592",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 147,
+      "unallocated": 57.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_593",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_595",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_596",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_597",
+      "objective": "max_confirmed_outcomes",
+      "issues": [],
+      "warnings": [],
+      "spent": 62,
+      "unallocated": 63.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_598",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 142,
+      "unallocated": 65.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_599",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_600",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 10.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_601",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_602",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_603",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_604",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_605",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 107,
+      "unallocated": 38.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_606",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_607",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_608",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_609",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 65,
+      "unallocated": 65.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_610",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_611",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_612",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_613",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 145,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_614",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 135,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_617",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 125,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_618",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_619",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 80,
+      "unallocated": 80.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_620",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 105,
+      "unallocated": 35.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_621",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_622",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_624",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_625",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_626",
+      "objective": "net_value",
+      "issues": [],
+      "warnings": [],
+      "spent": 160,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_627",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_628",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 10.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_629",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 77,
+      "unallocated": 78.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_631",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 2
+    },
+    {
+      "case_id": "case_632",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_634",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 155,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_635",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 130,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_638",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_639",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 150,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_640",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_641",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 120,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_642",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    },
+    {
+      "case_id": "case_643",
+      "objective": "cost_per_outcome",
+      "issues": [],
+      "warnings": [],
+      "spent": 140,
+      "unallocated": 0.0,
+      "allocations": 1
+    }
+  ]
+}
