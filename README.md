@@ -168,13 +168,7 @@ flowchart TD
 ├── AGENTS.md                  ← challenge transcript format
 ├── problem_statement.md       ← challenge contract
 ├── SUBMISSION.md              ← upload artifact rules
-├── dataset/                   ← supplied inputs (read only)
-│   ├── marketing_requests.csv        500 scored requests
-│   ├── sample_marketing_requests.csv 37 worked examples
-│   ├── sample_output.csv             one worked plan per sample
-│   ├── campaign_briefs/              30 briefs
-│   ├── media/                        images and video
-│   └── *.sqlite                      8 read-only databases
+├── dataset/                   ← not included; fetch from HackerRank locally (see Quickstart)
 └── code/
     ├── main.py                ← batch runner, cache, output.csv, traces
     ├── tools.py               ← read-only SQL tools, creative inspection, allocator
@@ -311,6 +305,22 @@ reviewer can see exactly why the budget stayed put.
 
 ## Quickstart
 
+### Get the dataset
+
+`dataset/` is **not included** in this repository. It is supplied by HackerRank
+for the Orchestrate challenge, and its use is governed by HackerRank's terms.
+Clone the official challenge repository and copy its `dataset/` folder to the
+repository root:
+
+```bash
+git clone --depth 1 https://github.com/interviewstreet/hackerrank-orchestrate-december26.git ../adcourt-dataset
+cp -r ../adcourt-dataset/dataset ./dataset
+```
+
+The local `dataset/` folder is ignored by git. Do not commit it.
+
+### Install
+
 ```bash
 python -m venv .venv
 # Windows
@@ -421,5 +431,7 @@ recommendation field.
 
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Savio Chacko Xavier.
 
-The challenge dataset under `dataset/` is supplied by HackerRank for the
-Orchestrate challenge and is not covered by this licence.
+The challenge dataset under `dataset/` is not included in this repository. It
+is supplied by HackerRank for the Orchestrate challenge and is governed by
+HackerRank's terms. The MIT licence covers only the AdCourt code and
+documentation.

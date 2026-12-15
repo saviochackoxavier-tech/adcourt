@@ -21,7 +21,7 @@ code/.cache/
 code/traces/
 *.log
 log.txt
-dataset/restricted/
+/dataset/
 
 # Generated submissions and archives
 output.csv

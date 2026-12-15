@@ -90,6 +90,15 @@ computed from SQLite rows filtered by `as_of`.
 
 ## Setup
 
+AdCourt expects the challenge dataset at `dataset/` in the repository root. It
+is not included in this repository because it belongs to HackerRank. Fetch it
+locally before running the code:
+
+```bash
+git clone --depth 1 https://github.com/interviewstreet/hackerrank-orchestrate-december26.git ../adcourt-dataset
+cp -r ../adcourt-dataset/dataset ./dataset
+```
+
 ```bash
 python -m venv .venv
 # Windows

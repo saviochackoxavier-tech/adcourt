@@ -6,14 +6,17 @@ logic trustworthy.
 ## Before you start
 
 * Open an issue for a bug or a design change before writing a large patch.
-* Do not commit data, keys or generated outputs. `.env` and the supplied
-  `dataset/` are read-only inputs.
+* Do not commit data, keys or generated outputs. `.env` and a local `dataset/`
+  folder are ignored by git and remain read-only inputs.
 
 ## Setup
 
 ```bash
 git clone https://github.com/saviochackoxavier-tech/adcourt.git
 cd adcourt
+# Fetch the challenge dataset locally (not included in this repository)
+git clone --depth 1 https://github.com/interviewstreet/hackerrank-orchestrate-december26.git ../adcourt-dataset
+cp -r ../adcourt-dataset/dataset ./dataset
 python -m venv .venv
 # Windows
 .venv\Scripts\pip install -r requirements.txt
