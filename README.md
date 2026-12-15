@@ -155,6 +155,10 @@ flowchart TD
 
 ## Repository structure
 
+The challenge instructions are not copied into this repository. Read the
+official contract at
+https://github.com/interviewstreet/hackerrank-orchestrate-december26.
+
 ```text
 .
 ├── README.md                  ← you are here
@@ -165,9 +169,6 @@ flowchart TD
 ├── CODE_OF_CONDUCT.md         ← Contributor Covenant v2.1
 ├── requirements.txt           ← pinned dependencies
 ├── .env.example               ← key template, no secret
-├── AGENTS.md                  ← challenge transcript format
-├── problem_statement.md       ← challenge contract
-├── SUBMISSION.md              ← upload artifact rules
 ├── dataset/                   ← not included; fetch from HackerRank locally (see Quickstart)
 └── code/
     ├── main.py                ← batch runner, cache, output.csv, traces
