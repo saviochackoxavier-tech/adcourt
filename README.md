@@ -338,7 +338,7 @@ print(agents.run_case('case_91')['row']['rationale'])"
 ### Sample validation
 
 ```bash
-python code/eval.py            # 37 samples against sample_output.csv
+python code/eval.py            # sample checks + LLM judge (saved report: 12 cases)
 ```
 
 Writes `code/eval_report.json` and prints the deterministic checks plus the
